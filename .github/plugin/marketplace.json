@@ -1,0 +1,13 @@
+{
+  "name": "saveslot",
+  "owner": { "name": "FluxVita", "email": "support@saveslot.ai" },
+  "metadata": { "description": "SaveSlot for GitHub Copilot." },
+  "plugins": [
+    {
+      "name": "saveslot",
+      "source": "./",
+      "description": "Connect GitHub Copilot to SaveSlot: the user's long-term record of spending, workouts, budgets, progress and anything else they track.",
+      "version": "0.1.0"
+    }
+  ]
+}
