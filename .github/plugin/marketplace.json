@@ -7,7 +7,7 @@
       "name": "saveslot",
       "source": "./",
       "description": "Connect GitHub Copilot to SaveSlot: the user's long-term record of spending, workouts, budgets, progress and anything else they track.",
-      "version": "0.1.0"
+      "version": "0.1.1"
     }
   ]
 }
