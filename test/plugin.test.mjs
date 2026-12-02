@@ -22,7 +22,7 @@ test('the manifest is Agent Plugins 1.0, named saveslot, versioned, licensed Apa
   assert.equal(plugin.name, 'saveslot')
   assert.match(plugin.version, /^\d+\.\d+\.\d+$/)
   assert.equal(plugin.license, 'Apache-2.0')
-  assert.equal(plugin.author.name, 'FluxVita')
+  assert.equal(plugin.author.name, 'Fluxvita Corporation')
   assert.equal(plugin.repository, 'https://github.com/fluxvita/saveslot-copilot-plugin')
 })
 
@@ -40,7 +40,7 @@ test('the MCP server is the hosted SaveSlot over streamable HTTP, with no creden
 
 test('the marketplace lists this plugin from the repository root, at the same name and version', () => {
   assert.equal(marketplace.name, 'saveslot')
-  assert.equal(marketplace.owner.name, 'FluxVita')
+  assert.equal(marketplace.owner.name, 'Fluxvita Corporation')
   assert.deepEqual(
     marketplace.plugins.map((p) => [p.name, p.source, p.version]),
     [['saveslot', './', plugin.version]],
