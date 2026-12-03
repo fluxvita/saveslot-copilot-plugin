@@ -4,7 +4,7 @@ English · [简体中文](README.zh-CN.md)
 
 Connects GitHub Copilot to [SaveSlot](https://saveslot.ai): the user's long-term record of spending, workouts, budgets, progress and anything else they track, shared by every agent they use, each value with its sources and history. What you record from Copilot, Claude, ChatGPT or any other connected agent, the next one can answer from.
 
-This is a community plugin made by FluxVita, the makers of SaveSlot. It is not made or endorsed by GitHub.
+This is a community plugin made by Fluxvita Corporation, the makers of SaveSlot. It is not made or endorsed by GitHub.
 
 The plugin, in the [Agent Plugins](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-cli-plugins) format that Copilot CLI installs, adds two things:
 
