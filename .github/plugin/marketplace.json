@@ -1,6 +1,6 @@
 {
   "name": "saveslot",
-  "owner": { "name": "Fluxvita Corporation", "email": "support@saveslot.ai" },
+  "owner": { "name": "FluxVita Corporation", "email": "support@saveslot.ai" },
   "metadata": { "description": "SaveSlot for GitHub Copilot." },
   "plugins": [
     {

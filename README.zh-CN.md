@@ -4,7 +4,7 @@
 
 把 GitHub Copilot 接到 [SaveSlot](https://saveslot.ai)：你长期记下的开销、运动、预算、进度和其他在跟踪的事，所有 Agent 共用一份，每个值都带来源和历史。在 Copilot、Claude、ChatGPT 或其他已连接的 Agent 里记下的，下一个都能接着回答。
 
-这是 SaveSlot 的出品方 Fluxvita Corporation 做的社区插件，不是 GitHub 官方出品，也未经 GitHub 认可。
+这是 SaveSlot 的出品方 FluxVita Corporation 做的社区插件，不是 GitHub 官方出品，也未经 GitHub 认可。
 
 插件用 Copilot CLI 安装的 [Agent Plugins](https://docs.github.com/en/copilot/concepts/agents/copilot-cli/about-cli-plugins) 格式，加两样东西：
 
