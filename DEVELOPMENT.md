@@ -10,7 +10,7 @@ How the plugin is put together, how to try a change in Copilot CLI, and the chec
 | --- | --- |
 | `plugin.json` | The Agent Plugins 1.0 manifest: name `saveslot`, version, links. The 1.0 manifest is closed: components sit at fixed places, not in fields. |
 | `mcp.json` | The hosted SaveSlot MCP server over streamable HTTP. Sign-in is OAuth, discovered from the server's 401; no key or secret is in the file. |
-| `skills/saveslot/SKILL.md` | When SaveSlot fits, when to read, when to offer to record, and how to connect. |
+| `skills/saveslot/SKILL.md` | When SaveSlot fits, when to read, when to record, and how to connect. |
 | `.github/plugin/marketplace.json` | Makes this repository a marketplace of one plugin, so `copilot plugin install saveslot@saveslot` works. |
 
 There is no build step: Copilot reads these files as they are. `package.json` only holds the development scripts.
